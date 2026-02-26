@@ -1,0 +1,13 @@
+[
+    { 
+        "name":"Ankush kumar",
+        "age": 21,
+        "language":["javascript","c++","pyhton"]
+    },
+    {
+        "name":"smith",
+        "age": 21,
+        "language":["javascript","c++","pyhton"]
+
+    }
+]
